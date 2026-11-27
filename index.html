@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Tugas Coding </title>
+    <link rel="icon" type="image/jpeg" href="code.jpeg">
+</head>
+<style>
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Times New Roman', Times, serif;
+background-color: #E8DCCB;
+color: #383044;
+}
+
+#header {
+padding: 30px 20px;
+background-color: #382746;
+text-align: center;
+color: #E8DCCB;
+}
+
+#header h1 {
+font-weight: bold;
+color: white;
+margin-bottom: 5px;
+font-size: 28px;
+}
+
+#header h3 {
+font-size: 16px;
+font-weight: normal;
+}
+
+nav {
+display: flex;
+padding: 12px;
+justify-content: center;
+background-color: #62466F;
+gap: 30px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+padding: 5px;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #E8DCCB;
+}
+
+#main {
+background-color: #ffffff;
+margin: 30px auto;
+padding: 40px;
+max-width: 1200px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+line-height: 1.6;
+}
+
+h1 {
+font-size: 24px;
+color: #382746;
+}
+
+h3 {
+font-size: 18px;
+color: #a68bb3;
+}
+
+p, li, td, label {
+font-size: 15px;
+}
+
+.image-container {
+margin: 25px 0;
+text-align: center;
+}
+
+.image-container img {
+margin: 0 10px;
+width: 300px;
+height: 200px;
+object-fit: cover;
+}
+
+ul {
+padding: 10px 20px;
+margin-left: 20px;
+margin-bottom: 30px;
+}
+
+ul li {
+margin-bottom: 10px;
+}
+
+table {
+width: 100%;
+text-align: left;
+margin-bottom: 40px;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+th, td {
+padding: 12px 15px;
+border: 1px solid #C9B9CE;
+}
+
+th {
+background-color: #382746;
+color: white;
+text-align: center;
+}
+
+tbody tr:nth-child(even) {
+background-color: #EDE4E9;
+}
+
+tfoot td {
+background-color: #D9C8D9;
+font-weight: bold;
+text-align: center;
+}
+
+#informasi {
+background-color: #EDE4E9;
+padding: 20px;
+margin: 25px 0 30px;
+border-left: 4px solid #62466F;
+}
+
+#informasi p {
+margin-top: 5px;
+}
+
+form {
+background-color: #EDE4E9;
+padding: 25px;
+margin-top: 20px;
+max-width: 100%;
+border: 1px solid #D9C8D9;
+}
+
+input[type="text"] {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid #C9B9CE;
+}
+
+button {
+background-color: #62466F;
+color: white;
+border: none;
+padding: 10px 20px;
+font-weight: bold;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #382746;
+}
+
+@media (max-width: 700px) {
+#main {
+margin: 15px;
+padding: 20px;
+}
+
+nav {
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.image-container img {
+width: 100%;
+margin: 8px 0;
+}
+
+table {
+font-size: 12px;
+}
+
+th, td {
+padding: 7px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div id="header">
+<h1>Digital Creativity and Programming Club</h1>
+<h3>Turning Ideas into Digital Creations</h3>
+</div>
+
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#jadwal">Jadwal & Silabus</a>
+<a href="#tujuan">Tujuan</a>
+<a href="#pendaftaran">Daftar Sekarang</a>
+</nav>
+
+<div id="main">
+
+<section id="beranda">
+
+<h1>Apa yang Dipelajari?</h1>
+
+<p style="margin-top: 15px; font-size: 15px; color: #333;">
+Di ekstrakurikuler ini, aku mengenal dunia teknologi dan pemrograman dari dasar. Kegiatan ini memberikan kesempatan untuk belajar membuat website, mengatur tampilannya, serta memahami cara kerja berbagai bahasa pemrograman.
+</p>
+
+<div class="image-container">
+<img src="html.png" alt="Ilustrasi Belajar HTML">
+<img src="css.png" alt="Ilustrasi Belajar CSS">
+<img src="javascript.png" alt="Ilustrasi Belajar JavaScript">
+</div>
+
+<h3>Kegiatan ini dirancang khusus untuk pemula. Berikut adalah materi intinya:</h3>
+
+<ul>
+<li><b>HTML (Hypertext Markup Language):</b> Mempelajari struktur dasar halaman website, seperti judul, paragraf, gambar, tabel, dan formulir.</li>
+
+<li><b>CSS (Cascading Style Sheets):</b> Belajar mengatur warna, jenis huruf, ukuran, dan tata letak agar tampilan website lebih menarik.</li>
+
+<li><b>JavaScript:</b> Mengenal bahasa pemrograman untuk membuat website lebih interaktif melalui tombol, notifikasi, dan fitur sederhana.</li>
+
+<li><b>Pengenalan Logika Python (Opsional):</b> Mempelajari dasar algoritma dan pemecahan masalah menggunakan bahasa Python.</li>
+</ul>
+
+</section>
+
+<section id="tujuan">
+
+<h3>Tujuan Mengikuti Ekstrakurikuler</h3>
+
+<p style="margin-top: 10px;">
+Saya ingin mengikuti ekstrakurikuler Digital Creativity and Programming Club karena tertarik mempelajari pemrograman sebagai bekal untuk melanjutkan pendidikan ke perguruan tinggi. Saya berharap dapat memahami dasar-dasar coding, mengembangkan kemampuan berpikir logis, serta memperoleh pengetahuan yang berguna dalam perkuliahan nantinya.
+</p>
+
+</section>
+
+<br>
+
+<section id="jadwal">
+
+<h3>Jadwal Kegiatan Ekstrakurikuler</h3>
+
+<table border="1" cellpadding="10" cellspacing="0">
+<thead>
+<tr>
+<th>Minggu ke-</th>
+<th>Materi Pembahasan</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td style="text-align:center;">Minggu ke-1</td>
+<td><b>Pengenalan HTML:</b> Instalasi text editor, tag dasar HTML, pembuatan judul, paragraf, dan list.</td>
+</tr>
+
+<tr>
+<td style="text-align:center;">Minggu ke-2</td>
+<td><b>Styling dengan CSS:</b> Mengenal warna, jenis huruf, background, dan cara mempercantik halaman website.</td>
+</tr>
+
+<tr>
+<td style="text-align:center;">Minggu ke-3</td>
+<td><b>Layouting Web:</b> Mengatur posisi gambar dan teks menggunakan CSS.</td>
+</tr>
+
+<tr>
+<td style="text-align:center;">Minggu ke-4</td>
+<td><b>Mini Project:</b> Membuat halaman portofolio pribadi sederhana menggunakan HTML dan CSS.</td>
+</tr>
+</tbody>
+</table>
+
+<div id="informasi">
+
+<h3>Informasi Ekstrakurikuler</h3>
+
+<p><b>Nama Pembimbing:</b> Mr. Glenn</p>
+<p><b>Hari Kegiatan:</b> Jumat</p>
+<p><b>Waktu:</b> 13.30 - 14.30 WIB</p>
+<p><b>Tempat:</b> Ruang Multimedia</p>
+
+</div>
+
+</section>
+
+<section id="pendaftaran">
+
+<h3>Form Pendaftaran Ekstrakulikuler</h3>
+
+<p style="margin-top: 10px; font-size: 15px; color: #555;">
+Isi data di bawah ini untuk bergabung bersama kami. Pastikan nama sesuai dengan absensi sekolah.
+</p>
+
+<form>
+
+<div id="nama">
+<label style="font-weight: bold;">Nama Lengkap</label><br>
+<input type="text" placeholder="Masukkan nama lengkap">
+</div>
+
+<div id="kelas" style="margin-top: 20px;">
+<label style="font-weight: bold">Tingkat Kelas:</label><br>
+
+<div style="margin-top: 5px;">
+<input type="radio" name="kelas"> Kelas 10
+<input type="radio" name="kelas"> Kelas 11
+<input type="radio" name="kelas"> Kelas 12
+</div>
+</div>
+
+<div id="minat" style="margin-top: 20px;">
+<label style="font-weight: bold">Fokus Minat Utama (Boleh pilih lebih dari satu):</label><br>
+
+<div style="margin-top: 5px;">
+<input type="checkbox"> Web Programming (Frontend)<br>
+<input type="checkbox"> Python / Logika Dasar<br>
+<input type="checkbox"> UI/UX Design
+</div>
+</div>
+
+<button type="submit" style="margin-top: 25px;">Kirim Pendaftaran</button>
+
+</form>
+
+</section>
+
+</div>
+
+</body>
+</html>
